@@ -1,4 +1,4 @@
-# aniketh-reddy- ## Aniketh Reddy
+## Aniketh Reddy
 
 CS @ KMIT Hyderabad | 3rd year | Graduating 2027
 
